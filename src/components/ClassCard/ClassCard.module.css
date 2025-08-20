@@ -1,0 +1,51 @@
+.class_card {
+    width: 387px;
+    height: 510px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 28px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.class_card_title {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 42px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.class_card_info {
+    display: flex;
+    width: fit-content;
+    margin: 16px auto 0;
+    gap: 29.25px;
+
+    dl {
+        font-size: 16px;
+        line-height: 24px;
+        color: rgba(34, 36, 67, 1);
+
+        dd {
+            margin-top: 4px;
+            font-weight: 600;
+        }
+    }
+}
+
+.class_card_book {
+    display: block;
+    width: 307px;
+    margin: 0 auto;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(247, 59, 80, 1);
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}

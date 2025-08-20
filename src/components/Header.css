@@ -1,0 +1,38 @@
+.header {
+    margin-top: 32px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.header-nav {
+    list-style-type: none;
+    margin-left: 56px;
+    gap: 48px;
+}
+
+.header-nav-item {
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(34, 36, 67, 1);
+
+    a {
+        color: rgba(34, 36, 67, 1);
+
+        &:hover {
+            color: rgba(247, 59, 80, 1);
+        }
+    }
+}
+
+.header-contact {
+    display: block;
+    width: 130px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background-color: rgba(34, 36, 67, 1);
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}

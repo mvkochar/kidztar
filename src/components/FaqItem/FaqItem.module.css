@@ -1,0 +1,38 @@
+.faq_item {
+    width: 700px;
+    padding: 24px 28px;
+    background-color: var(--white);
+    border-radius: 10px;
+}
+
+.faq_item_top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.faq_item_question {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 32px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.faq_item_action {
+    display: block;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.faq_item_answer {
+    width: 512px;
+    margin-top: 8px;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, .7);
+}
+
+.d_n {
+    display: none;
+}

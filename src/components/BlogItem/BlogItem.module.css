@@ -1,0 +1,37 @@
+.blog_item {
+    width: 387px;
+}
+
+.blog_item_main {
+    width: 100%;
+    height: 300px;
+    padding-top: 20px;
+    padding-left: 232px;
+}
+
+.blog_item_cat {
+    width: fit-content;
+    height: fit-content;
+    padding: 6px 28px;
+    background-color: rgba(247, 59, 80, 1);
+    border-radius: 100px;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--white);
+}
+
+.blog_item_title {
+    margin-top: 18px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 32px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.blog_item_date {
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(34, 36, 67, .5);
+} 
