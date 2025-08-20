@@ -1,0 +1,89 @@
+.footer-bar {
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.footer-desc {
+    width: 387px;
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(34, 36, 67, .8);
+}
+
+.footer-social {
+    margin-top: 72px;
+    gap: 8px;
+}
+
+.footer-menu {
+    gap: 120px;
+}
+
+.footer-bl-title {
+    margin-bottom: 16px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 32px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.footer-bl-list {
+    list-style-type: none;
+
+    li {
+        margin-bottom: 12px;
+        font-size: 16px;
+        line-height: 24px;
+        color: rgba(34, 36, 67, .8);
+
+        a {
+            color: rgba(34, 36, 67, .8);
+
+            &:hover {
+                color: rgba(247, 59, 80, 1);
+            }
+        }
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.footer-bl-contact {
+    width: 190px;
+
+    li {
+        margin-bottom: 22px;
+    }
+}
+
+.footer-bl-link {
+    display: block;
+    margin-top: 48px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-decoration: underline;
+    color: rgba(34, 36, 67, 1);
+}
+
+.footer-info {
+    margin-top: 64px;
+    padding: 24px 100px;
+    background-color: rgba(34, 36, 67, 1);
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--white);
+}
+
+.footer-links {
+    gap: 24px;
+
+    a {
+       color: var(--white); 
+    }
+}
+
