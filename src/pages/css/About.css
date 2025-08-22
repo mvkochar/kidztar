@@ -1,0 +1,276 @@
+.about-main {
+    margin-top: 32px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background: url('/images/about-main-bg.png') no-repeat;
+}
+
+.about-main-title {
+    margin-top: 16px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 80px;
+    text-align: center;
+    color: rgba(34, 36, 67, 1);
+}
+
+.about-content {
+    margin-top: 120px;
+    margin-left: 100px;
+    gap: 47px;
+}
+
+.about-content-title,
+.about-values-title,
+.about-awards-title {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 56px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.about-content-title {
+    width: 525px;
+}
+
+.about-content-desc {
+    width: 526px;
+    margin-top: 16px;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, .7);
+}
+
+.about-values {
+    margin-top: 120px;
+    padding: 100px;
+    padding-bottom: 200px;
+    background: url("/images/about-values-bg.png") no-repeat;
+}
+
+.about-values-title {
+    width: 387px;
+}
+
+.about-values-desc {
+    width: 489px;
+    align-self: flex-end;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, .7);
+}
+
+.about-values-box {
+    margin-top: 48px;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+
+.about-values-item {
+    width: 610px;
+    padding: 32px;
+    background-color: var(--white);
+    border-radius: 20px;
+    gap: 20px;
+
+    dl {
+        dt {
+            font-family: "Nunito", sans-serif;
+            font-weight: 800;
+            font-size: 24px;
+            line-height: 32px;
+            color: rgba(34, 36, 67, 1);
+        }
+
+        dd {
+            margin-top: 4px;
+            font-size: 16px;
+            line-height: 24px;
+            color: rgba(34, 36, 67, .7);
+        }
+    }
+}
+
+.about-classes {
+    margin-top: 56px;
+}
+
+.about-classes-title {
+    width: 540px;
+    margin: 0 auto;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 68px;
+    text-align: center;
+    color: rgba(34, 36, 67, 1);
+}
+
+.about-classes-box {
+    margin-top: 48px;
+    margin-left: 100px;
+    flex-wrap: wrap;
+    column-gap: 56px;
+    row-gap: 48px;
+}
+
+.about-classes-item {
+    width: 376px;
+    gap: 18px;
+
+    dl {
+        dt {
+            font-family: "Nunito", sans-serif;
+            font-weight: 800;
+            font-size: 32px;
+            line-height: 42px;
+            color: rgba(34, 36, 67, 1);
+        }
+
+        dd {
+            margin-top: 2px;
+            font-size: 16px;
+            line-height: 24px;
+            color: rgba(34, 36, 67, .7);
+        }
+    }
+}
+
+.about-classes-link {
+    display: block;
+    width: 221px;
+    margin: 64px auto 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(34, 36, 67, 1);
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: var(--white);
+}
+
+.about-awards {
+    margin-top: 120px;
+    padding-top: 100.32px;
+    padding-bottom: 100.32px;
+    padding-left: 120px;
+    gap: 118px;
+    background-color: rgba(255, 246, 241, 1);
+}
+
+.about-awards-title {
+    width: 405px;
+}
+
+.about-awards-desc {
+    width: 525px;
+    margin-top: 16px;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, .7);
+}
+
+.about-awards-logos {
+    margin-top: 80px;
+    gap: 32px;
+}
+
+.about-team {
+    margin-top: 120px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.about-team-title {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 56px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.about-team-all {
+    display: block;
+    align-self: flex-end;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-decoration: underline;
+    color: rgba(34, 36, 67, 1);
+}
+
+.about-team-box {
+    margin-top: 48px;
+    gap: 40px;
+}
+
+.about-video {
+    margin-top: 120px;
+}
+
+.about-stats {
+    margin-top: 56px;
+    margin-left: 100px;
+    gap: 103.33px;
+
+    dl {
+        dt {
+            font-family: "Nunito", sans-serif;
+            font-weight: 800;
+            font-size: 56px;
+            line-height: 68px;
+            text-align: center;
+            color: rgba(34, 36, 67, 1);
+        }
+
+        dd {
+            width: fit-content;
+            height: fit-content;
+            margin-top: 16px;
+            padding: 6px 28px;
+            background-color: #AED032;
+            border-radius: 100px;
+            font-size: 20px;
+            line-height: 30px;
+            color: var(--white);
+        }
+    }
+}
+
+.about-cta {
+    margin-top: 120px;
+    margin-bottom: 32px;
+    padding-top: 80px;
+    padding-bottom: 164px;
+    background: url('/images/home-cta-bg.png') no-repeat;
+}
+
+.about-cta-title {
+    width: 729px;
+    margin: 0 auto;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 80px;
+    text-align: center;
+    color: rgba(34, 36, 67, 1);
+}
+
+.about-cta-link {
+    display: block;
+    width: 196px;
+    margin: 24px auto 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(247, 59, 80, 1);
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}

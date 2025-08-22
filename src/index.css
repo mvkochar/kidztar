@@ -80,3 +80,21 @@ body {
 .fw-black {
   font-weight: 900;
 }
+
+.page-bredcrumbs {
+  width: fit-content;
+  margin: 0 auto;
+  gap: 16px;
+  font-size: 16px;
+  font-size: 24px;
+  color: rgba(34, 36, 67, 1);
+
+  .prev-page,
+  .prev-page a {
+    color: rgba(34, 36, 67, .5);
+  }
+
+  .current-page {
+    font-weight: 600;
+  } 
+}
