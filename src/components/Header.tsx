@@ -11,7 +11,7 @@ const Header = () => {
             <li className="header-nav-item"><Link to="/about">About</Link></li>
             <li className="header-nav-item"><Link to="/classes">Classes</Link></li>
             <li className="header-nav-item"><Link to="/teachers">Teachers</Link></li>
-            <li className="header-nav-item"><a href="">Events</a></li>
+            <li className="header-nav-item"><Link to="/events">Events</Link></li>
             <li className="header-nav-item"><a href="">Blog</a></li>
           </ul>
         </nav>
