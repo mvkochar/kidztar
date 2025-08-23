@@ -1,0 +1,57 @@
+.teachers-main {
+    margin-top: 40px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background: url("/images/teachers-main-bg.png") no-repeat;
+}
+
+.teachers-main-title {
+    margin-top: 16px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 80px;
+    text-align: center;
+    color: rgba(34, 36, 67, 1);
+}
+
+.teachers-content {
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    flex-wrap: wrap;
+    row-gap: 40px;
+}
+
+.teachers-cta {
+    margin-top: 120px;
+    margin-bottom: 32px;
+    padding-top: 80px;
+    padding-bottom: 164px;
+    background: url('/images/home-cta-bg.png') no-repeat;
+}
+
+.teachers-cta-title {
+    width: 729px;
+    margin: 0 auto;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 80px;
+    text-align: center;
+    color: rgba(34, 36, 67, 1);
+}
+
+.teachers-cta-link {
+    display: block;
+    width: 196px;
+    margin: 24px auto 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(247, 59, 80, 1);
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}
