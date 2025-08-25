@@ -1,0 +1,287 @@
+.contact-main {
+    margin-top: 88px;
+    margin-left: 100px;
+    gap: 67px;
+}
+
+.contact-main-title {
+    width: 495px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 80px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.contact-main-desc {
+    width: 533px;
+    margin-top: 12px;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, .7);
+}
+
+.contact-main-hours {
+    width: 533px;
+    margin-top: 82px;
+    padding-top: 58px;
+    padding-bottom: 24px;
+    padding-left: 24px;
+    background: url("/images/hours-bg.png") no-repeat;
+    border-radius: 20px;
+
+    .hours-title {
+        font-family: "Nunito", sans-serif;
+        font-weight: 800;
+        font-size: 24px;
+        line-height: 32px;
+        color: rgba(34, 36, 67, 1);
+    }
+
+    .hours-time {
+        width: 485px;
+        margin-top: 16px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        padding-left: 32px;
+        background-color: var(--white);
+        border-radius: 10px;
+        flex-direction: column;
+        gap: 8px;
+
+        dl {
+            display: flex;
+            gap: 100px;
+
+            dt {
+                width: 97px;
+                font-family: "Nunito", sans-serif;
+                font-weight: 700;
+                font-size: 20px;
+                line-height: 30px;
+                color: rgba(34, 36, 67, 1);
+            }
+
+            dd {
+                font-size: 20px;
+                line-height: 30px;
+                color: rgba(34, 36, 67, .7);
+            }
+        }
+    }
+}
+
+.contact-main-fm {
+    width: 640px;
+    height: fit-content;
+    padding: 28px 24px;
+    background-color: rgba(215, 246, 255, 1);
+    border-radius: 20px;
+
+    .input-box {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    input,
+    textarea,
+    button {
+        display: block;
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        padding-top: 30px;
+        padding-left: 24px;
+        background-color: var(--white);
+        border: none;
+        border-radius: 10px;
+        outline: none;
+        font-family: "Poppins", sans-serif;
+        font-size: 20px;
+        line-height: 30px;
+        color: rgba(34, 36, 67, .7);
+
+        &::placeholder {
+            color: rgba(34, 36, 67, .3);
+        }
+    }
+
+    input {
+        padding-bottom: 30px;
+    }
+
+    textarea {
+        height: 220px;
+        resize: none;
+    }
+
+    button {
+        margin-top: 24px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        background-color: rgba(247, 59, 80, 1);
+        border: none;
+        border-radius: 100px;
+        cursor: pointer;
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 30px;
+        color: var(--white);
+    }
+}
+
+.contact-about {
+    margin-top: 120px;
+    padding: 80px 100px;
+    background-color: rgba(255, 211, 88, 1);
+}
+
+.contact-map {
+    position: relative;
+    height: 522px;
+}
+
+.contact-map-view {
+    display: block;
+    width: 199px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(34, 36, 67, 1);
+    border-radius: 100px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: var(--white);
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+}
+
+.contact-touch {
+    margin-top: 40px;
+}
+
+.contact-touch-title {
+    margin-top: 8px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 68px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.contact-touch-location {
+    margin-top: 16px;
+    padding-left: 32px;
+    background: url("/images/location.png") no-repeat;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.contact-touch >div:nth-child(1) {
+    flex-shrink: 0;
+}
+
+.contact-touch >div:nth-child(2) {
+    height: fit-content;
+    margin-left: 153px;
+    margin-right: 100px;
+    padding-left: 40px;
+    border-left: 4px solid var(--white);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    dl {
+        dt {
+            font-size: 16px;
+            line-height: 24px;
+            color: rgba(34, 36, 67, .7);
+        }
+
+        dd {
+            margin-top: 2px;
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 30px;
+            color: rgba(34, 36, 67, 1);
+        }
+    }
+}
+
+.contact-faq {
+    margin-top: 120px;
+    margin-left: 100px;
+    gap: 80px;
+}
+
+.contact-faq-content {
+    flex-direction: column;
+    gap: 16px;
+
+    >div {
+        background-color: rgba(255, 246, 241, 1);
+    }
+}
+
+.contact-faq-title {
+    width: 324px;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 68px;
+    color: rgba(34, 36, 67, 1);
+}
+
+.contact-faq-desc {
+    width: 390px;
+    margin-top: 12px;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(34, 36, 67, .7);
+}
+
+.contact-faq-pic {
+    margin-top: 111px;
+    margin-left: 260px;
+}
+
+.contact-cta {
+    margin-top: 120px;
+    margin-bottom: 32px;
+    padding-top: 80px;
+    padding-bottom: 164px;
+    background: url('/images/home-cta-bg.png') no-repeat;
+}
+
+.contact-cta-title {
+    width: 729px;
+    margin: 0 auto;
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 80px;
+    text-align: center;
+    color: rgba(34, 36, 67, 1);
+}
+
+.contact-cta-link {
+    display: block;
+    width: 196px;
+    margin: 24px auto 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgba(247, 59, 80, 1);
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}
